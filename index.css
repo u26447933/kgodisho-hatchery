@@ -74,7 +74,7 @@ nav a:hover{
 
 .hero{
     height: 550px;
-    background:url("images/hero-banner.jpg.jpeg");
+    background:url("hero-banner.jpg.jpeg");
     background-size:cover;
     background-position:center;
     display:flex;
