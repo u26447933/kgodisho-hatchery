@@ -73,7 +73,7 @@ nav a:hover{
 /* HERO */
 
 .hero{
-    min-height: 450px;
+    height: 450px;
     
     background:url("hero-banner.jpg.jpeg");
     background-size:cover;
