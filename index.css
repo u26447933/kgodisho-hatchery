@@ -73,7 +73,8 @@ nav a:hover{
 /* HERO */
 
 .hero{
-    height: 550px;
+    min-height: 450px;
+    height:65vh
     background:url("hero-banner.jpg.jpeg");
     background-size:cover;
     background-position:center;
@@ -393,71 +394,59 @@ footer{
         padding:70px 5%;
     }
 }
-/* RESPONSIVE HERO BANNER */
+/* RESPONSIVE HERO SECTION */
 
-.hero {
-    height: auto;
-    min-height: clamp(380px, 65vh, 550px);
-    padding: 24px 16px;
-    box-sizing: border-box;
-    background-size: cover;
-    background-position: center;
-}
-
-.overlay {
-    width: min(100%, 900px);
-    box-sizing: border-box;
-    padding: clamp(20px, 4vw, 48px);
-    text-align: center;
-}
-
-.overlay h1 {
-    font-size: clamp(28px, 5vw, 56px);
-    line-height: 1.1;
-}
-
-.overlay p {
-    font-size: clamp(14px, 1.5vw, 20px);
-    line-height: 1.5;
-}
-
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-}
-
-/* MOBILE SCREENS */
-
-@media (max-width: 600px) {
+/* Tablets and smaller screens */
+@media (max-width: 768px) {
 
     .hero {
+        height: auto;
         min-height: 420px;
-        padding: 16px 12px;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .overlay {
+        width: 95%;
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+
+    .overlay h1 {
+        font-size: clamp(28px, 5vw, 38px);
+    }
+
+    .overlay p {
+        font-size: clamp(14px, 2.5vw, 17px);
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 380px;
+        height: auto;
+        padding: 20px 12px;
     }
 
     .overlay {
         width: 100%;
-        padding: 20px 12px;
+        padding: 25px 15px;
     }
 
     .overlay h1 {
-        font-size: clamp(25px, 8vw, 36px);
+        font-size: clamp(23px, 7vw, 30px);
+        line-height: 1.2;
     }
 
     .overlay p {
-        font-size: 15px;
+        font-size: clamp(13px, 3.8vw, 16px);
+        line-height: 1.5;
     }
 
     .hero-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .hero-buttons .btn {
-        width: min(100%, 240px);
-        box-sizing: border-box;
-        text-align: center;
+        flex-wrap: wrap;
+        gap: 10px;
     }
 }
