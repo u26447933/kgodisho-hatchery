@@ -73,9 +73,7 @@ nav a:hover{
 /* HERO */
 
 .hero{
-    height: 360px;
-    height: auto;
-    padding:30px 15px;
+    height: 450px;
     background:url("hero-banner.jpg.jpeg");
     background-size:cover;
     background-position:center;
@@ -88,20 +86,20 @@ nav a:hover{
     background:rgba(0,0,0,0.65);
     color:white;
     text-align:center;
-    padding:25px;
+    padding:50px;
     max-width: 850px;
     box-sizing:border-box;
     border-radius:12px;
 }
 
 .overlay h1{
-    font-size: clamp(24px,4vw,48px);
-    margin-bottom:12px;
+    font-size: 4rem;
+    margin-bottom:15px;
 }
 
 .overlay p{
-    font-size: clamp(13px,1.5vw,18px);
-    margin-bottom:20px;
+    font-size: 1.2rem;
+    margin-bottom:30px;
 }
 
 .hero-buttons{
@@ -398,37 +396,3 @@ footer{
     }
 }
 
-/* MOBILE RESPONSIVE HERO BANNER */
-@media (max-width: 600px) {
-
-    .hero {
-        height: auto;
-        min-height: 280px;
-        padding: 20px 10px;
-        background-size: cover;
-        background-position: center;
-    }
-
-    .overlay {
-        width: 95%;
-        max-width: 100%;
-        padding: 15px;
-        box-sizing: border-box;
-    }
-
-    .overlay h1 {
-        font-size: 23px;
-        margin-bottom: 10px;
-    }
-
-    .overlay p {
-        font-size: 12px;
-        margin-bottom: 15px;
-    }
-
-    .hero-buttons {
-        gap: 8px;
-        flex-wrap: wrap;
-    }
-
-}
