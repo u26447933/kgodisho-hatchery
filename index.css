@@ -513,3 +513,13 @@ footer{
     object-fit: cover;
     border-radius: 10px;
 }
+/* SERVICE PICTURE SIZING */
+
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 15px;
+}
